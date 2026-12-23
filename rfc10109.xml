@@ -292,7 +292,7 @@ The ratio of increased size can be mitigated by only distributing a limited time
             </dd>
           </dl>
           <t>
-When schedules are both generated and executed centrally, there is a consistency risk between different managed devices because if one device fails to be reconfigured in wall-clock time, its configuration will no longer align with the other devices that are supposed all to operate on the same schedule.
+When schedules are both generated and executed centrally, there is a consistency risk between different managed devices because if one device fails to be reconfigured in wall-clock time, its configuration will no longer align with the other devices that are all supposed to operate on the same schedule.
 To recover from this kind of situation, either reattempt to configure the misaligned device can be made to bring it back into alignment with the other devices, or the configurations of the other devices need to be rolled back into consistency, which will then cause all the devices to be off schedule.
           </t>
           <t>
